@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+<defs>
+  <pattern id="cut" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path fill="#1b1311" d="M0 0h2v6H0z"/></pattern>
+  <pattern id="light" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><path fill="#f3ede1" d="M0 0h1.5v5H0z"/></pattern>
+  <filter id="print" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".34" numOctaves="3" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="1.65" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<g filter="url(#print)" stroke="#1b1311" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="#f3ede1">
+<!-- Storm lines -->
+<path d="M39 93L112 28M67 85L132 27M99 66L136 34M164 56L199 25M177 59L187 50M205 50L235 24M219 62L245 40M79 118L98 100M229 90L257 63M268 77L290 55" stroke-width="2.3"/>
+<path fill="#1b1311" stroke="none" d="M25 94L67 54L32 95ZM43 110L73 86L52 109ZM121 57L177 14L142 46ZM218 37L230 20L242 13ZM237 79L270 42L286 35Z"/>
+<!-- Wind and spray -->
+<path fill="#1b1311" d="M13 195C52 197 55 243 134 201C189 173 183 96 253 89Q275 87 290 97Q258 95 250 129C244 155 275 175 308 150Q289 194 263 207Q181 236 153 256Q69 302 17 239Z"/>
+<path fill="url(#light)" stroke="none" d="M33 218Q86 262 144 201L194 145L153 223L63 264ZM245 127Q240 173 283 171L253 198L213 206Z"/>
+<path d="M194 150Q211 82 268 88Q301 91 303 114Q300 119 297 115Q287 103 280 107Q289 118 282 120Q275 110 266 115L259 122Q247 111 237 126Q226 135 230 143Q218 137 210 160Z"/>
+<path d="M241 107Q264 88 287 104M216 133L226 121" stroke-width="2" fill="none"/>
+<!-- Folded paper boat -->
+<g transform="rotate(-12 151 162)">
+<path d="M45 119L147 164L259 114L208 194L88 191Z" fill="#c50032"/>
+<path d="M76 164L146 64L217 169Z" fill="#c50032"/>
+<path d="M146 64L127 152L98 155Z"/>
+<path d="M146 64L159 143L181 153L157 169Z" fill="#1b1311"/>
+<path fill="url(#cut)" stroke="none" d="M147 73L205 156L177 161Z"/>
+<path d="M44 118L204 185L147 215L85 190Z" fill="#c50032"/>
+<path d="M110 191L259 114L220 195L158 224Z" fill="#c50032"/>
+<path d="M111 190L255 118L176 175L169 219Z" stroke-width="2"/>
+<path d="M55 129L126 170L109 176Z" stroke="none"/>
+<path d="M176 187L181 175L241 133L212 171L224 151Z" fill="url(#cut)" stroke="none"/>
+<path fill="#1b1311" stroke="none" d="M75 157L113 182L94 179L119 193L93 190ZM234 148L221 184L189 191Z"/>
+</g>
+<!-- Foreground breaker -->
+<path fill="#1b1311" d="M14 221Q76 236 165 188C215 162 252 160 281 193Q246 176 232 208Q216 247 304 218Q252 273 188 251Q132 292 43 271L74 265Q30 251 14 221Z"/>
+<path d="M24 213C58 238 127 207 184 175Q225 153 268 172Q287 181 289 205Q279 194 267 193Q277 207 268 209Q262 201 257 203Q250 207 254 214Q242 211 242 198Q232 195 225 208Q218 200 211 204L210 198Q197 207 195 214L190 208Q179 211 175 222Q166 215 153 227Q139 224 126 235L124 231Q81 248 63 232Q41 237 24 213Z"/>
+<path fill="#1b1311" stroke="none" d="M141 211Q241 145 275 187Q241 167 201 188L223 187L192 197L185 196L162 212L163 206ZM45 221L68 225L55 226ZM84 222L136 206L108 220Z"/>
+<path fill="none" stroke="#f3ede1" stroke-width="2.6" d="M45 242Q100 271 179 230M72 260Q136 264 189 222M116 267Q170 256 202 220M164 257Q191 246 207 215M218 214Q199 247 260 243M224 211Q218 244 279 230M82 197L100 203"/>
+<path d="M15 266L45 270M50 279L103 285M131 282L160 278M174 273L210 261M196 277L227 268M236 264L274 258M261 268L290 259" stroke-width="2.4"/>
+<path fill="#1b1311" d="M38 183Q12 158 28 158Q36 159 38 183M63 196Q39 188 49 182Q54 179 63 196M12 204Q5 191 16 194L22 203ZM284 132Q296 126 294 136Q289 144 278 146Z"/>
+</g></svg>

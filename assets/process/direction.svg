@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+<defs>
+  <pattern id="cut" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path fill="#1b1311" d="M0 0h2v6H0z"/></pattern>
+  <pattern id="light" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><path fill="#f3ede1" d="M0 0h1.5v5H0z"/></pattern>
+  <filter id="print" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".34" numOctaves="3" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="1.65" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<g filter="url(#print)" stroke="#1b1311" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="#f3ede1">
+<!-- Ridges and the fork -->
+<circle cx="211" cy="85" r="48" fill="#c50032" stroke="none"/>
+<path fill="#1b1311" stroke="none" d="M10 125L55 84L77 93L138 26L178 86L187 74L220 109L265 61L311 115L299 114L308 126L265 118L232 129L182 116L156 123L108 110L65 121Z"/>
+<path stroke="none" d="M77 108L137 32L115 78L128 69L109 95L111 85L94 99L101 86ZM143 45L174 89L155 74L160 89L144 72L137 79ZM242 103L265 67L260 91L268 83L265 96L276 104L257 99L248 107ZM41 104L55 88L71 96L59 94L53 105L54 96Z"/>
+<path fill="none" stroke-width="1.6" stroke="#f3ede1" d="M97 108L123 92L116 101L133 89M138 87L127 106M135 108L148 89M146 104L154 97M159 107L165 100M170 107L179 100M226 119L256 106M248 117L267 111M279 106L286 108"/>
+<path fill="#1b1311" stroke="none" d="M247 33Q261 29 266 38Q274 25 293 28Q278 31 266 45Q262 37 247 33M54 48Q69 44 81 55Q83 43 101 41Q88 48 84 61Q70 51 54 48"/>
+<path d="M11 126Q72 111 141 120T309 124L308 145L249 167L309 190L287 240L115 212L23 170Z" fill="url(#cut)" stroke="none"/>
+<path fill="#c50032" d="M154 222C179 173 298 161 236 136L200 122C298 128 318 152 244 183C273 175 302 179 309 190C272 184 232 197 218 237Z"/>
+<path fill="none" stroke-width="2" d="M12 135L83 124M21 141L70 136M241 127L279 131M268 156L256 165M291 137L307 139M277 171L302 166M271 210L299 199M255 231L303 210M282 226L298 218"/>
+<!-- compass bow and barrel -->
+<g transform="rotate(-17 140 190)">
+<circle cx="140" cy="63" r="26" fill="#1b1311"/><circle cx="140" cy="63" r="18"/>
+<path fill="none" stroke="#f3ede1" stroke-width="2" d="M118 62A22 22 0 0 1 153 45"/>
+<rect x="123" y="76" width="34" height="23" rx="6" fill="#c50032"/>
+<path d="M129 80V93M135 79V92M140 79V92M149 79V90M154 80V90" stroke-width="2"/>
+<circle cx="140" cy="198" r="109" fill="#1b1311"/>
+<circle cx="140" cy="198" r="105" fill="url(#light)" stroke="none"/>
+<circle cx="140" cy="188" r="108" fill="#c50032"/>
+<circle cx="140" cy="188" r="103" fill="#1b1311" stroke-width="2" stroke="#f3ede1"/>
+<circle cx="140" cy="188" r="96"/>
+<circle cx="140" cy="188" r="89" stroke-width="10" stroke-dasharray="1.7 5.29"/>
+<circle cx="140" cy="188" r="82" stroke-width="2"/>
+<circle cx="140" cy="188" r="60" stroke-width="1.5" stroke-dasharray="2 4"/>
+<path d="M140 110L150 163L193 135L166 177L218 188L165 198L193 241L151 211L140 266L130 211L87 241L115 198L62 188L115 177L87 135L130 163Z" stroke-width="2"/>
+<path fill="#1b1311" stroke="none" d="M140 110V188L150 163ZM193 135L140 188L166 177ZM218 188H140L165 198ZM193 241L140 188L151 211ZM140 266V188L130 211ZM87 241L140 188L115 198ZM62 188H140L115 177ZM87 135L140 188L130 163Z"/>
+<g transform="rotate(48 140 188)">
+<path fill="#1b1311" opacity=".32" stroke="none" d="M145 106L166 190L145 279L122 190Z"/>
+<path fill="#c50032" d="M140 97L159 188L140 279L121 188Z"/>
+<path fill="#1b1311" d="M121 188H159L140 279Z"/>
+<path stroke="none" d="M140 112V184L125 186ZM140 260V195L154 191Z"/>
+<circle cx="140" cy="188" r="13"/><circle cx="140" cy="188" r="6" fill="#c50032"/>
+</g></g>
+<path stroke-width="2" d="M30 279L65 277M55 286L86 284M227 273L284 266M240 279L266 277M153 305L211 301"/>
+</g></svg>

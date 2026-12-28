@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+<defs>
+  <pattern id="cut" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path fill="#1b1311" d="M0 0h2v6H0z"/></pattern>
+  <pattern id="light" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><path fill="#f3ede1" d="M0 0h1.5v5H0z"/></pattern>
+  <filter id="print" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".34" numOctaves="3" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="1.65" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<g filter="url(#print)" stroke="#1b1311" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="#f3ede1">
+<!-- Sleeve, fingers, handle -->
+<path fill="#1b1311" d="M294 18L219 37L225 87L309 66L308 43Z"/>
+<path fill="url(#light)" stroke="none" d="M298 28L236 53L240 78L304 59Z"/>
+<path d="M227 31L200 39L216 94L244 84Z" fill="#c50032"/>
+<path d="M227 40L237 77M221 71L226 84M209 47L216 64" stroke-width="2"/>
+<circle cx="225" cy="76" r="4"/>
+<path d="M202 45L169 41L133 52L105 83Q101 97 115 94L134 83L149 111L183 102L214 84Z"/>
+<path fill="url(#cut)" stroke="none" d="M131 70L174 52L158 68L208 55L210 74L185 98L138 95Z"/>
+<path fill="#1b1311" d="M78 95L239 81L245 94L81 108Z"/>
+<path d="M117 83L137 65L144 87L157 76L189 73L191 95Q191 109 177 108Q170 117 161 111Q150 121 143 114Q126 121 124 108Z"/>
+<path fill="#1b1311" stroke="none" d="M135 87L143 93L151 113L142 113ZM153 80L161 85L166 111L159 110ZM172 76L179 81L181 107L177 106Z"/>
+<path d="M109 91L120 85L137 72Q145 70 152 77Q169 93 178 83Q183 76 166 64L158 59" fill="#f3ede1"/>
+<path fill="none" stroke-width="2" d="M155 75L164 70L175 78M132 58L146 55M190 80L201 66M190 89L205 77M127 94L132 104M104 88L115 76"/>
+<!-- End boards, tools -->
+<path fill="#1b1311" d="M43 219V153L74 97Q81 83 98 104L131 174L225 95Q239 73 252 96L289 156V248L110 282Z"/>
+<path fill="url(#light)" stroke="none" d="M220 120L241 101L283 158L283 208L222 223Z"/>
+<path d="M57 181L253 144L278 185L95 222Z" fill="#c50032"/>
+<g transform="rotate(-20 68 159)">
+<path d="M51 181V116L69 78L85 116V199Z" fill="#c50032"/>
+<path d="M51 116L69 78L85 116L72 111L63 117Z"/>
+<path d="M63 92L69 78L76 94Z" fill="#1b1311"/>
+<path stroke-width="2" d="M63 119V181M74 119V187"/>
+</g>
+<path d="M108 203L88 128L118 119L146 206Z"/>
+<path d="M99 130L96 132M92 140L109 135M95 147L104 144M98 154L114 149M101 162L109 159M102 169L119 164M105 177L115 173M110 185L125 179" stroke-width="2.5"/>
+<path d="M140 200L192 112L235 188ZM172 180L190 149L205 174Z" fill-rule="evenodd" fill="#c50032"/>
+<path d="M193 118L229 184L221 184Z" fill="url(#cut)" stroke="none"/>
+<path d="M244 174L265 103L286 110L263 185Z"/>
+<path d="M263 113L272 116M261 119L274 123M258 125L266 127M256 131L271 136M254 138L262 140M252 144L264 148" stroke-width="2.5"/>
+<!-- dovetails and grain -->
+<path fill="#c50032" d="M27 174L109 197L291 163L291 248L109 289L26 259Z"/>
+<path fill="#1b1311" d="M27 174L109 197V288L26 259Z"/>
+<path fill="url(#light)" stroke="none" d="M33 182L100 201L101 276L31 254Z"/>
+<path d="M28 175L108 194L292 160V169L108 204L28 183Z"/>
+<path d="M107 204L108 284L125 281L124 263L111 264L111 243L124 241L123 223L110 225M289 173L276 176L276 192L290 189M289 208L277 211L277 227L289 224" fill="#1b1311"/>
+<path d="M130 210L202 198M148 211L160 209M204 205L263 191M130 231L173 224M132 242Q162 239 176 228T244 210L266 204M130 253L159 247M183 242L265 221M144 265L210 249M202 256L269 239M131 272L181 262M238 199L265 194" fill="none" stroke-width="2.4"/>
+<path fill="#1b1311" stroke="none" d="M154 220L266 184L215 203ZM188 233L249 216L231 225ZM126 261L158 250L173 249ZM207 263L286 240L287 246Z"/>
+<path d="M159 222Q183 222 201 211Q222 201 229 209Q233 216 207 223Q191 225 177 233" stroke-width="2.3" fill="none"/>
+<path fill="#1b1311" d="M193 220Q210 205 219 211Q213 218 193 220Z"/>
+<path d="M23 277L70 292M66 300L126 297M161 290L261 269M204 290L278 270M267 261L300 251" stroke-width="2.2"/>
+</g></svg>

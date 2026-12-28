@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 580" class="portrait" aria-hidden="true">
+  <defs>
+    <linearGradient id="skin" x2="0" y2="1">
+      <stop stop-color="#a7002b"/><stop offset=".31" stop-color="#ce0033"/>
+      <stop offset=".63" stop-color="#ef6972"/><stop offset=".89" stop-color="#f5ecdb"/>
+    </linearGradient>
+    <linearGradient id="ear" x2="0" y2="1">
+      <stop stop-color="#ce0033"/><stop offset="1" stop-color="#f5ecdb"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".15" y2="1">
+      <stop stop-color="#f5ecdb" stop-opacity=".36"/><stop offset=".58" stop-color="#f5ecdb" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="weave" width="40" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+      <path d="M0 0 40 64M40 0 0 64M20 0 40 32 20 64 0 32Z" stroke="#f5ecdb" fill="none" stroke-width=".85" opacity=".55"/>
+      <path d="m20 25 5 7-5 7-5-7Z" fill="#f5ecdb"/>
+    </pattern>
+    <pattern id="curls" width="32" height="23" patternUnits="userSpaceOnUse">
+      <path d="M1 13Q8-3 15 12M17 24Q24 8 31 23" fill="none" stroke="#bc1638" stroke-width="1.5" opacity=".45"/>
+    </pattern>
+    <g id="petal"><path d="M0 0-12-27 0-55 12-27Z"/><path d="M0-15V-39" stroke="#f5ecdb" stroke-width="2"/></g>
+    <g id="bloom" fill="#ca0033">
+      <use href="#petal"/><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/>
+      <use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/>
+      <circle r="11"/><circle r="5" fill="#f5ecdb"/>
+    </g>
+    <g id="coat">
+      <path fill="#f5ecdb" d="M-14 612Q1 536 76 502L310 399 420 580Z"/>
+      <path d="M130 580 203 445 317 392 420 535V580Z"/>
+      <path fill="url(#weave)" d="M130 580 203 445 317 392 420 535V580Z"/>
+      <path d="M320 368 188 473 257 480 210 517 265 580H420V510Z"/>
+      <path stroke="#f5ecdb" stroke-width="1.4" fill="none" d="M265 580 210 517 257 480 188 473 320 368M338 576 273 457 246 468"/>
+      <path d="M310 376 411 580H370Z" fill="#ca0033"/>
+      <use href="#bloom" transform="translate(97 548) scale(.72)"/>
+    </g>
+    <g id="side">
+      <path d="M309 200Q259 172 275 244Q284 293 316 277Z" fill="url(#ear)" stroke="#1b1311" stroke-width="4"/>
+      <path d="M286 235Q284 209 304 220L303 259Q290 256 296 243Q301 223 286 235"/>
+    </g>
+    <g id="specs">
+      <path d="M300 194Q341 175 402 194L413 204Q411 263 356 261Q306 259 300 194Z" stroke="#1b1311" stroke-width="9" fill="url(#glass)"/>
+      <path class="shade" d="M300 194Q341 175 402 194L413 204Q411 263 356 261Q306 259 300 194Z"/>
+      <path d="M320 195Q346 187 371 191" stroke="#f5ecdb" fill="none" stroke-linecap="round" stroke-width="3"/>
+      <path d="M276 187 307 195 309 215 297 211 276 198Z"/>
+      <circle cx="295" cy="201" r="2.5" fill="#f5ecdb"/>
+    </g>
+    <g id="brow">
+      <path d="M310 182Q346 145 401 171L396 182Q346 167 310 182"/>
+    </g>
+    <g id="eye">
+      <path d="M323 218Q355 185 391 216Q361 238 323 218" fill="#f5ecdb"/>
+      <circle class="iris" cx="359" cy="215" r="13"/><circle class="iris" fill="#f5ecdb" cx="364" cy="211" r="3.7"/>
+      <path d="M317 217Q356 178 393 218Q355 193 325 221Z"/>
+      <path d="M333 230Q359 245 378 234Q357 249 333 230" opacity=".72"/>
+    </g>
+    <path id="hair" d="M300 183Q281 174 285 158Q270 150 278 132Q262 116 275 100Q265 79 285 66Q281 43 306 41Q312 19 335 23Q350 1 374 12Q391-5 413 7Q432-5 449 10Q472-1 487 18Q511 9 522 33Q549 34 548 57Q572 65 562 89Q583 101 566 124Q580 143 560 157Q566 174 541 187L536 230 521 155Q520 123 492 120Q471 104 454 116Q433 107 416 118Q397 106 381 116Q361 107 347 122Q320 120 316 159L305 230Z"/>
+  </defs>
+  <g fill="#1b1311">
+    <use href="#coat"/><use href="#coat" transform="translate(840) scale(-1 1)"/>
+    <path d="M312 363Q420 325 528 363V433L446 580H394L312 433Z"/>
+    <path d="M316 369Q420 415 524 369V415Q420 475 316 415Z" fill="#ca0033"/>
+    <path d="M310 414Q420 484 530 414M322 440Q420 503 518 440" stroke="#f5ecdb" stroke-width="2" fill="none"/>
+    <path d="m420 490 23 32-23 32-23-32Z" fill="#f5ecdb"/><path d="m420 503 13 19-13 19-13-19Z" fill="#ca0033"/>
+    <g class="face">
+      <use href="#side"/><use href="#side" transform="translate(840) scale(-1 1)"/>
+      <path d="M296 138C287 32 553 32 544 138L534 258Q532 328 459 381Q420 398 381 381Q308 328 306 258Z" fill="url(#skin)"/>
+      <use href="#hair"/><use href="#hair" fill="url(#curls)"/>
+      <path d="M303 218Q320 285 360 286Q378 268 407 278L420 288 433 278Q462 268 480 286Q520 285 537 218L535 280Q528 337 467 384Q420 407 373 384Q312 337 305 280Z"/>
+      <path fill="#f5ecdb" d="M359 314Q376 285 420 292Q464 285 481 314L458 351H382Z"/>
+      <path d="M344 305Q361 303 380 283L412 277 417 292Q392 288 372 302Q357 312 344 305M496 305Q479 303 460 283L428 277 423 292Q448 288 468 302Q483 312 496 305"/>
+      <path d="M380 309 409 300 420 303 431 300 460 309Q420 336 380 309" fill="#ca0033"/>
+      <path d="M373 307Q420 314 467 307Q420 319 373 307M398 333H442L433 360H407Z"/>
+      <path d="M419 215 408 255 395 260Q393 269 405 270L420 275 435 270Q447 269 445 260L432 255 423 215Z"/>
+      <path d="M400 266Q418 257 440 266Q422 251 400 266" fill="#b00027"/>
+      <use href="#brow"/><use href="#brow" transform="translate(840) scale(-1 1)"/>
+      <g class="eyes"><use href="#eye"/><use href="#eye" transform="translate(840) scale(-1 1)"/></g>
+      <g class="headphones">
+        <path d="M250 207V157C250-76 590-76 590 157V207" fill="none" stroke="#1b1311" stroke-width="25"/>
+        <path d="M250 199V157C250-76 590-76 590 157V199" fill="none" stroke="#f5ecdb" stroke-width="3"/>
+        <rect x="223" y="165" width="74" height="121" rx="32"/>
+        <rect x="543" y="165" width="74" height="121" rx="32"/>
+        <path d="M268 173V278M572 173V278" stroke="#ca0033" stroke-width="4"/>
+        <circle cx="244" cy="226" r="25" fill="#f5ecdb"/>
+        <circle cx="596" cy="226" r="25" fill="#f5ecdb"/>
+        <use href="#bloom" transform="translate(244 226) scale(.38)"/>
+        <use href="#bloom" transform="translate(596 226) scale(.38)"/>
+      </g>
+      <use href="#specs"/><use href="#specs" transform="translate(840) scale(-1 1)"/>
+      <path d="M409 207Q420 199 431 207" stroke="#1b1311" stroke-width="10" fill="none"/>
+      <g class="lens-flash" fill="#f5ecdb">
+        <path d="M320 220 331 223 334 235 337 223 348 220 337 217 334 206 331 217Z"/>
+        <path d="M479 214 494 218 498 233 502 218 517 214 502 210 498 195 494 210Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

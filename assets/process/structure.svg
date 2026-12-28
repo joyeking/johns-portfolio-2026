@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+<defs>
+  <pattern id="cut" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path fill="#1b1311" d="M0 0h2v6H0z"/></pattern>
+  <pattern id="light" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><path fill="#f3ede1" d="M0 0h1.5v5H0z"/></pattern>
+  <filter id="print" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".34" numOctaves="3" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="1.65" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<g filter="url(#print)" stroke="#1b1311" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="#f3ede1">
+<!-- Crane and suspended tie -->
+<circle cx="221" cy="90" r="63" fill="#c50032" stroke="none"/>
+<path stroke="none" d="M154 115L274 106L242 115L300 116L266 122L168 126ZM178 50L240 46L207 51Z"/>
+<path fill="#1b1311" d="M45 155L64 29H73L95 154H77L69 70L60 154Z"/>
+<path stroke-width="3" fill="none" d="M59 116L78 94L64 75L75 56M58 119L85 141L55 144ZM18 53L68 15L251 53M65 45L68 15L72 43"/>
+<path d="M16 44H260L272 57H16Z" fill="#1b1311"/>
+<path stroke="#f3ede1" stroke-width="1.9" fill="none" d="M20 48H257M26 54L37 48L47 54L58 48L69 54L80 48L91 54L102 48L113 54L124 48L135 54L146 48L157 54L168 48L179 54L190 48L201 54L212 48L223 54L234 48L245 54L256 48L266 54"/>
+<path d="M21 58V78H48V58M167 58V80H175V58" fill="url(#cut)"/>
+<path d="M171 81Q181 89 171 93Q164 95 164 86M123 115L171 89L228 115" fill="none" stroke-width="2.6"/>
+<path fill="#c50032" d="M102 110L239 118L238 131L101 123Z"/>
+<path fill="#1b1311" d="M102 123L238 131L231 136L95 128L95 115L102 110Z"/>
+<path d="M108 115L151 117M122 120L203 124M161 118L232 123" stroke-width="1.6"/>
+<!-- River -->
+<path fill="url(#cut)" stroke="none" d="M1 197Q110 211 180 202L313 184L302 229L56 246Z"/>
+<path fill="#1b1311" stroke="none" d="M10 213L146 206L112 218L184 212L132 229L237 213L310 214L256 229L181 227L126 236L13 229M42 260L164 242L151 251L278 235L241 252L185 253L212 257L115 261L152 255ZM80 282L236 260L187 276L247 271L225 280L118 282L147 276ZM128 296L195 289L173 297Z"/>
+<!-- Rocky banks -->
+<path fill="#1b1311" d="M6 159L54 149L94 170L83 195L102 225L72 235L77 253L14 239L28 228L6 214ZM246 161L313 153L306 181L314 198L291 207L297 222L237 237L248 210L230 195Z"/>
+<path fill="url(#light)" stroke="none" d="M8 165L54 157L27 190L8 212ZM81 181L64 203L85 219L42 219ZM240 185L284 170L248 207ZM258 214L288 207L275 226L243 231Z"/>
+<path stroke="none" d="M15 168L48 161L22 175L26 172ZM39 189L59 167L52 193L67 177L42 211L45 199L20 222ZM17 225L72 234L47 237L57 242ZM254 176L298 167L276 191L287 175ZM258 200L304 176L289 195L272 198L278 190Z"/>
+<!-- Arch with triangulated braces -->
+<path d="M22 158L300 147V160L22 172Z" fill="#c50032"/>
+<path d="M27 164L103 161M174 158L264 153" stroke-width="2"/>
+<path fill="#1b1311" d="M51 171L267 162L259 209H247C218 160 107 164 78 214L57 216Z"/>
+<path d="M69 174L83 193L99 173ZM105 173L90 192L128 172ZM247 167L237 181L212 168ZM252 171L244 184L256 196Z" stroke-width="1.5"/>
+<path stroke="#f3ede1" stroke-width="2" fill="none" d="M76 207Q92 177 152 174T250 203M58 185L69 204M60 180L71 198M253 170L260 182"/>
+<path d="M111 220L149 216M156 224L203 214M15 252L42 255M205 284L239 280M86 265L118 265" stroke-width="2"/>
+</g></svg>
